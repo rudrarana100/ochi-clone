@@ -1,0 +1,15 @@
+@import "tailwindcss"; 
+@font-face {
+    font-family: founders;
+    src: url("fonts/FoundersGrotesk-Semibold (1).ttf");
+}
+@font-face {
+    font-family: neue;
+    src: url("src/fonts/NeueMontreal-Regular.ttf");
+}
+body{
+    background: #F1F1F1;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
